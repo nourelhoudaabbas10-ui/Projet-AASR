@@ -1,0 +1,4 @@
+,F1 macro (moy ± écart-type),F1 macro,Rappel macro,Précision macro,Accuracy,Temps (s),Rappel Heartbleed,Rappel Infiltration,Rappel Web Attack - Sql Injection
+Aucun traitement,0.889 ± 0.012,0.893,0.873,0.926,0.9947,69,0.89,0.72,0.41
+Poids adoucis seulement,0.876 ± 0.019,0.881,0.86,0.928,0.9947,65,0.89,0.69,0.24
+Sous-échantillonnage + SMOTE léger,0.904 ± 0.021,0.905,0.895,0.92,0.9947,30,1.0,0.72,0.59

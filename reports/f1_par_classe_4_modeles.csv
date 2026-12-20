@@ -1,0 +1,16 @@
+,k-NN (k=5),Régression logistique,Arbre de décision,Random Forest
+BENIGN,0.98,0.95,1.0,1.0
+Bot,0.8,0.5,0.94,0.96
+DDoS,1.0,0.95,1.0,1.0
+DoS GoldenEye,0.99,0.95,1.0,1.0
+DoS Hulk,0.99,0.92,1.0,1.0
+DoS Slowhttptest,0.99,0.89,0.99,0.99
+DoS slowloris,0.98,0.93,0.99,0.99
+FTP-Patator,0.99,0.7,1.0,1.0
+Heartbleed,0.8,1.0,1.0,1.0
+Infiltration,0.48,0.44,0.75,0.83
+PortScan,0.97,0.94,1.0,1.0
+SSH-Patator,0.97,0.89,0.99,1.0
+Web Attack - Brute Force,0.7,0.63,0.7,0.76
+Web Attack - Sql Injection,0.35,0.0,0.46,0.8
+Web Attack - XSS,0.33,0.04,0.41,0.37

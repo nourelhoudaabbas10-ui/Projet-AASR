@@ -1,0 +1,5 @@
+,Accuracy,Précision macro,Rappel macro,F1 macro,PR-AUC macro,Fausses alertes (% des BENIGN),Attaques détectées (%),Temps (ms / 1000 flux)
+k-NN (k=5),0.9796,0.787,0.889,0.822,0.819,2.59,99.53,279.5
+Régression logistique,0.9308,0.716,0.753,0.718,0.766,7.74,98.93,0.5
+Arbre de décision,0.9929,0.864,0.911,0.881,0.819,0.42,99.88,0.7
+Random Forest,0.9946,0.917,0.918,0.913,0.934,0.19,99.82,7.6
